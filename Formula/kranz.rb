@@ -5,25 +5,25 @@ class Kranz < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kranz-org/kranz/releases/download/v0.18.1/kranz_0.18.1_Darwin_arm64.tar.gz"
-      sha256 "fe97ff5930ec49bdc734b4fc18aa6dbbfb850effc42927983c1b38f7eab0773f"
+      url "https://github.com/kranz-org/kranz/releases/download/v0.19.0/kranz_0.19.0_Darwin_arm64.tar.gz"
+      sha256 "24ab338f0885d541ef7e11edf8d0f6c6c33ae447edb9676affd9cd12f15ec9fc"
     end
 
     on_intel do
-      url "https://github.com/kranz-org/kranz/releases/download/v0.18.1/kranz_0.18.1_Darwin_x86_64.tar.gz"
-      sha256 "e95b1aaa7980960fcae9c976f9513dffe25cba932af3eacd20609af0041692c3"
+      url "https://github.com/kranz-org/kranz/releases/download/v0.19.0/kranz_0.19.0_Darwin_x86_64.tar.gz"
+      sha256 "b85f1a53ee1893d17059dc47573b3e2e5d330a485d8bfc565ebd8f83df59f1cf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kranz-org/kranz/releases/download/v0.18.1/kranz_0.18.1_Linux_arm64.tar.gz"
-      sha256 "c71bb8dca64edd37582d28eacab85fb9d1d3da8c145366f1efbfd1ab47adb585"
+      url "https://github.com/kranz-org/kranz/releases/download/v0.19.0/kranz_0.19.0_Linux_arm64.tar.gz"
+      sha256 "73d0cb086f7381ad1d7862b37abe7560a117c018266bd7f2d70789f5686121b6"
     end
 
     on_intel do
-      url "https://github.com/kranz-org/kranz/releases/download/v0.18.1/kranz_0.18.1_Linux_x86_64.tar.gz"
-      sha256 "32e55d7e869dbc8090644cde0e039d94caf5f91718e33e938827ce7311b64701"
+      url "https://github.com/kranz-org/kranz/releases/download/v0.19.0/kranz_0.19.0_Linux_x86_64.tar.gz"
+      sha256 "73485142fa8b9b237e8bf2945b2cb536367122db72a4e8c621bb9ff64307c175"
     end
   end
 
